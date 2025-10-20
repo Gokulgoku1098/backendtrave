@@ -1,0 +1,17 @@
+{
+  "name": "travel-bucketlist-server",
+  "version": "1.0.0",
+  "description": "Backend for Travel Bucket List app using JSON Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "author": "",
+  "license": "ISC"
+}

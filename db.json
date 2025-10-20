@@ -1,0 +1,16 @@
+{
+  "travelList": [
+    {
+      "place": "chinq",
+      "date": "2025-10-15",
+      "notes": "Visited",
+      "id": "bf1d"
+    },
+    {
+      "place": "ui",
+      "date": "2025-10-10",
+      "notes": "Visited",
+      "id": "8972"
+    }
+  ]
+}
